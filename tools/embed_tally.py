@@ -26,6 +26,16 @@ if not REMOVE and not re.fullmatch(r"[A-Za-z0-9]{6,12}", FORM_EN or ""):
 
 OPEN, CLOSE = "<!-- Quote form (Tally) -->", "<!-- End quote form (Tally) -->"
 BLOCK = re.compile(re.escape(OPEN) + r".*?" + re.escape(CLOSE), re.S)
+# Legacy hand-added embed: a formbox div holding a Tally iframe, plus the loader
+# script that may follow it. Remove it so a page keeps exactly one form.
+LEGACY = re.compile(
+    r'\s*<div class="formbox">\s*<iframe[^>]*tally\.so/embed[^>]*>.*?</iframe>\s*</div>'
+    r'(?:\s*<script[^>]*tally\.so/widgets/embed\.js[^>]*>\s*</script>)?',
+    re.S)
+
+
+def strip_all(h):
+    return LEGACY.sub("", BLOCK.sub("", h))
 
 
 def embed(form_id, title):
@@ -59,7 +69,7 @@ for path, fid, title in TARGETS:
         skipped.append(path)          # no form id supplied for this language
         continue
     h = open(path, encoding="utf-8").read()
-    h = BLOCK.sub("", h)
+    h = strip_all(h)
     if not REMOVE:
         m = re.search(r'(</p>)', h[h.index("<main>"):])
         idx = h.index("<main>") + m.end()
