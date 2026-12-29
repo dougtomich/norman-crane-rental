@@ -23,4 +23,30 @@
 <ul><li><a href="/">Crane rental in Norman, OK</a></li><li><a href="/crane-rental-cost/">What crane rental costs</a></li><li><a href="/operated-crane-rental/">Operated crane rental</a></li><li><a href="/boom-truck-rental/">Boom truck rental</a></li><li><a href="/service-areas/">Service areas</a></li><li><a href="/get-a-quote/">Get a free quote</a></li><li><a href="/es/">Espanol: Renta de Gruas Norman</a></li></ul>
 </div></main>
 <footer><div class="wrap">(c) 2026 Norman Crane Rental &middot; Norman, OK</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>

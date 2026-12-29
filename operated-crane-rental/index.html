@@ -192,4 +192,30 @@
 <p class="disclose">Norman Crane Rental is a local referral service. We pass your request to an independent, insured crane company that serves central Oklahoma; that company quotes, schedules and does the lift.</p>
 </div></main>
 <footer><div class="wrap">© 2026 Norman Crane Rental · Norman, OK · <a href="/how-it-works/">How it works</a> · <a href="/privacy/">Privacy</a> · Updated 2026-12-29</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>
