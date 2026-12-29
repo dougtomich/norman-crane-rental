@@ -2,6 +2,15 @@
 <html lang="es-US">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LH6CQ9B1JZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LH6CQ9B1JZ');
+</script>
+<!-- End Google tag -->
 <title>Precios de Renta de Grúa en Norman, OK: Costo por Hora (2026)</title>
 <meta name="description" content="Precios de renta de grúa en Norman, OK: unos $150 a $450 por hora por una grúa chica con operador, más tarifas por día, grúas de 200 toneladas y grúas torre, con fuentes.">
 <link rel="canonical" href="https://normancranerental.com/es/costo-renta-de-grua/">
@@ -226,7 +235,7 @@
 <body>
 <header><div class="wrap top"><a class="brand" href="/es/">Renta de Grúas Norman</a>
 <span class="actions"><a href="/es/cotizacion/">Pida su cotización gratis</a><a class="alt" href="tel:+18323900779">Llamar (832) 390-0779</a><a class="alt" href="sms:+18323900779">Mensaje</a><a class="alt" href="/crane-rental-cost/" hreflang="en">English</a></span></div>
-<nav><div class="wrap"><a href="/es/grua-con-operador/">Grúa con operador</a><a href="/es/renta-camion-grua/">Camión grúa</a><a href="/es/montaje-de-trusses/">Trusses</a><a href="/es/izaje-unidades-aire-acondicionado/">Aire acondicionado</a><a href="/es/costo-renta-de-grua/">Costos</a><a href="/es/zonas-de-servicio/">Zonas</a><a href="/es/preguntas-frecuentes/">Preguntas</a><a href="/es/como-funciona/">Cómo funciona</a></div></nav></header>
+<nav><div class="wrap"><a href="/es/grua-con-operador/">Grúa con operador</a><a href="/es/renta-camion-grua/">Camión grúa</a><a href="/es/montaje-de-trusses/">Trusses</a><a href="/es/izaje-unidades-aire-acondicionado/">Aire acondicionado</a><a href="/es/que-tamano-de-grua-necesito/">&iquest;Qu&eacute; tama&ntilde;o?</a><a href="/es/costo-renta-de-grua/">Costos</a><a href="/es/zonas-de-servicio/">Zonas</a><a href="/es/preguntas-frecuentes/">Preguntas</a><a href="/es/como-funciona/">Cómo funciona</a></div></nav></header>
 <section class="hero"><div class="wrap"><h1>Precios de renta de grúa en Norman: costo por hora y por día (2026)</h1><p class="lead">Rentar una grúa en Norman normalmente cuesta de $150 a $450 por hora por un camión grúa o una grúa chica con operador, con un mínimo de 3 a 4 horas y el viaje cobrado de ida y vuelta. Un trabajo residencial sencillo de medio día muchas veces sale entre $700 y $1,800 antes del cargo por combustible; las grúas grandes cuestan más.</p></div></section>
 <main><div class="wrap">
 <p><small>Revisado el 29 de diciembre de 2026. Los rangos vienen de las fuentes públicas al final de esta página. Son un punto de partida, no una cotización; cada compañía de grúas en Oklahoma pone sus propias tarifas.</small></p>
@@ -260,4 +269,30 @@
 <p class="disclose">Renta de Grúas Norman es un servicio local de referencias. Pasamos su solicitud a una compañía de grúas independiente y asegurada que da servicio en el centro de Oklahoma; esa compañía cotiza, agenda y hace el trabajo.</p>
 </div></main>
 <footer><div class="wrap">© 2026 Renta de Grúas Norman · Norman, OK · <a href="/es/como-funciona/">Cómo funciona</a> · <a href="/es/privacidad/">Privacidad</a> · Updated 2026-12-29</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>

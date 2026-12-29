@@ -2,6 +2,15 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LH6CQ9B1JZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LH6CQ9B1JZ');
+</script>
+<!-- End Google tag -->
 <title>Free Crane Rental Quote | Norman, OK</title>
 <meta name="description" content="Request a free written crane rental quote in Norman, OK. Send the load, reach and date.">
 <link rel="canonical" href="https://normancranerental.com/get-a-quote/">
@@ -91,13 +100,40 @@
 <body>
 <header><div class="wrap top"><a class="brand" href="/">Norman Crane Rental</a>
 <span class="actions"><a href="/get-a-quote/">Get a free quote</a><a class="alt" href="tel:+18323900779">Call (832) 390-0779</a><a class="alt" href="sms:+18323900779">Text</a><a class="alt" href="/es/cotizacion/" hreflang="es">Español</a></span></div>
-<nav><div class="wrap"><a href="/operated-crane-rental/">Operated crane</a><a href="/boom-truck-rental/">Boom truck</a><a href="/truss-setting/">Truss setting</a><a href="/hvac-rooftop-unit-lifts/">HVAC lifts</a><a href="/crane-rental-cost/">Cost</a><a href="/service-areas/">Service areas</a><a href="/faq/">FAQ</a><a href="/how-it-works/">How it works</a></div></nav></header>
+<nav><div class="wrap"><a href="/operated-crane-rental/">Operated crane</a><a href="/boom-truck-rental/">Boom truck</a><a href="/truss-setting/">Truss setting</a><a href="/hvac-rooftop-unit-lifts/">HVAC lifts</a><a href="/what-size-crane-do-i-need/">What size crane?</a><a href="/crane-rental-cost/">Cost</a><a href="/service-areas/">Service areas</a><a href="/faq/">FAQ</a><a href="/how-it-works/">How it works</a></div></nav></header>
 <section class="hero"><div class="wrap"><h1>Get a free crane quote</h1><p class="lead">Send the weight, the reach and the date. A local operator replies with a written quote.</p></div></section>
 <main><div class="wrap">
+<p class="answer"><strong>Short answer:</strong> Send the weight of the load, how far the crane has to reach, the address and the date. That is enough for a local crane company to put a written price on it, usually within one business day. Quotes are free.</p>
 <div class="formbox"><iframe data-tally-src="https://tally.so/embed/Ge0oWz?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="620" frameborder="0" title="Get a free quote"></iframe></div><script async src="https://tally.so/widgets/embed.js"></script>
 
 
 <p class="disclose">Norman Crane Rental is a local referral service. We pass your request to an independent, insured crane company that serves central Oklahoma; that company quotes, schedules and does the lift.</p>
 </div></main>
-<footer><div class="wrap">© 2026 Norman Crane Rental · Norman, OK · <a href="/how-it-works/">How it works</a> · <a href="/privacy/">Privacy</a> · Updated 2026-12-23</div></footer>
+<footer><div class="wrap">© 2026 Norman Crane Rental · Norman, OK · <a href="/how-it-works/">How it works</a> · <a href="/privacy/">Privacy</a> · Updated 2026-12-29</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>

@@ -2,6 +2,15 @@
 <html lang="es-US">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LH6CQ9B1JZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LH6CQ9B1JZ');
+</script>
+<!-- End Google tag -->
 <title>Renta de Camión Grúa en Norman, OK | Precios y Cotización</title>
 <meta name="description" content="Renta de camión grúa con operador en Norman, OK: las tarifas publicadas van de unos $145 a $175 por hora con mínimo de 3 a 4 horas. Tamaños, qué levanta, zonas.">
 <link rel="canonical" href="https://normancranerental.com/es/renta-camion-grua/">
@@ -202,9 +211,10 @@
 <body>
 <header><div class="wrap top"><a class="brand" href="/es/">Renta de Grúas Norman</a>
 <span class="actions"><a href="/es/cotizacion/">Pida su cotización gratis</a><a class="alt" href="tel:+18323900779">Llamar (832) 390-0779</a><a class="alt" href="sms:+18323900779">Mensaje</a><a class="alt" href="/boom-truck-rental/" hreflang="en">English</a></span></div>
-<nav><div class="wrap"><a href="/es/grua-con-operador/">Grúa con operador</a><a href="/es/renta-camion-grua/">Camión grúa</a><a href="/es/montaje-de-trusses/">Trusses</a><a href="/es/izaje-unidades-aire-acondicionado/">Aire acondicionado</a><a href="/es/costo-renta-de-grua/">Costos</a><a href="/es/zonas-de-servicio/">Zonas</a><a href="/es/preguntas-frecuentes/">Preguntas</a><a href="/es/como-funciona/">Cómo funciona</a></div></nav></header>
+<nav><div class="wrap"><a href="/es/grua-con-operador/">Grúa con operador</a><a href="/es/renta-camion-grua/">Camión grúa</a><a href="/es/montaje-de-trusses/">Trusses</a><a href="/es/izaje-unidades-aire-acondicionado/">Aire acondicionado</a><a href="/es/que-tamano-de-grua-necesito/">&iquest;Qu&eacute; tama&ntilde;o?</a><a href="/es/costo-renta-de-grua/">Costos</a><a href="/es/zonas-de-servicio/">Zonas</a><a href="/es/preguntas-frecuentes/">Preguntas</a><a href="/es/como-funciona/">Cómo funciona</a></div></nav></header>
 <section class="hero"><div class="wrap"><h1>Renta de camión grúa en Norman</h1><p class="lead">Un camión grúa es una grúa montada en un camión de plataforma. Se instala rápido, cabe en entradas angostas y sirve para casi todos los trabajos ligeros en casas y negocios chicos en Norman y sus alrededores.</p></div></section>
 <main><div class="wrap">
+<p class="answer"><strong>Respuesta corta:</strong> El cami&oacute;n gr&uacute;a es el izaje con operador m&aacute;s chico y m&aacute;s barato, para cargas de hasta unas 10 a 15 toneladas a poco alcance. Las tarifas publicadas van de unos $145 a $175 por hora con m&iacute;nimo de 3 a 4 horas (<a href="/es/costo-renta-de-grua/">estimado t&iacute;pico, ver fuentes</a>). Es lo normal para anuncios, aire acondicionado, trusses y casetas.</p>
 <h2>Precio de renta de camión grúa</h2>
 <p>El camión grúa normalmente es la grúa con operador más barata para un trabajo ligero. Las listas de precios de compañías de grúas que reunió BuilderMuse en 2026 ponen el camión grúa entre unos $145 y $175 por hora con operador:</p>
 <table><thead><tr><th>Camión grúa</th><th>Tarifa publicada, con operador</th><th>Mínimo</th><th>Lista de precios</th></tr></thead><tbody>
@@ -228,4 +238,30 @@
 <p class="disclose">Renta de Grúas Norman es un servicio local de referencias. Pasamos su solicitud a una compañía de grúas independiente y asegurada que da servicio en el centro de Oklahoma; esa compañía cotiza, agenda y hace el trabajo.</p>
 </div></main>
 <footer><div class="wrap">© 2026 Renta de Grúas Norman · Norman, OK · <a href="/es/como-funciona/">Cómo funciona</a> · <a href="/es/privacidad/">Privacidad</a> · Updated 2026-12-29</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>

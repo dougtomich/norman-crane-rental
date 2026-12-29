@@ -2,6 +2,15 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LH6CQ9B1JZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LH6CQ9B1JZ');
+</script>
+<!-- End Google tag -->
 <title>Crane for Fiberglass Pool Installation in Norman, OK</title>
 <meta name="description" content="Crane service to set fiberglass pool shells in Norman backyards, including lifts over the house. What size crane, what it costs, how to plan.">
 <link rel="canonical" href="https://normancranerental.com/pool-installation-crane/">
@@ -178,9 +187,10 @@
 <body>
 <header><div class="wrap top"><a class="brand" href="/">Norman Crane Rental</a>
 <span class="actions"><a href="/get-a-quote/">Get a free quote</a><a class="alt" href="tel:+18323900779">Call (832) 390-0779</a><a class="alt" href="sms:+18323900779">Text</a><a class="alt" href="/es/grua-para-albercas/" hreflang="es">Español</a></span></div>
-<nav><div class="wrap"><a href="/operated-crane-rental/">Operated crane</a><a href="/boom-truck-rental/">Boom truck</a><a href="/truss-setting/">Truss setting</a><a href="/hvac-rooftop-unit-lifts/">HVAC lifts</a><a href="/crane-rental-cost/">Cost</a><a href="/service-areas/">Service areas</a><a href="/faq/">FAQ</a><a href="/how-it-works/">How it works</a></div></nav></header>
+<nav><div class="wrap"><a href="/operated-crane-rental/">Operated crane</a><a href="/boom-truck-rental/">Boom truck</a><a href="/truss-setting/">Truss setting</a><a href="/hvac-rooftop-unit-lifts/">HVAC lifts</a><a href="/what-size-crane-do-i-need/">What size crane?</a><a href="/crane-rental-cost/">Cost</a><a href="/service-areas/">Service areas</a><a href="/faq/">FAQ</a><a href="/how-it-works/">How it works</a></div></nav></header>
 <section class="hero"><div class="wrap"><h1>Crane for fiberglass pool installation in Norman</h1><p class="lead">Most fiberglass pools in Norman go in with a 40 to 90 ton truck crane that lifts the shell over the house or fence into the backyard. Plan on a half-day crane visit and a written quote based on the shell weight and the reach.</p></div></section>
 <main><div class="wrap">
+<p class="answer"><strong>Short answer:</strong> Setting a fiberglass pool shell takes about 2 to 4 hours of crane time. Shells weigh roughly 1,500 to 4,000 lb, so the crane is sized by how far it has to reach, not by weight: a backyard behind a house usually needs a 40 to 70 ton crane to clear the roof (<a href="/crane-rental-cost/">typical estimate, see sources</a>).</p>
 <h2>Why pool sets need more crane than you expect</h2>
 <p>A pool shell is light for its size, but it is wide and usually has to travel 50 to 100 feet from the street, over a roof line, to the hole. Reach, not weight, sets the crane size. The pool maker's spec sheet lists the shell weight; send it with the distance from the curb to the far edge of the hole.</p>
 <h2>What to have ready</h2><ul><li>The hole dug, leveled and inspected by your installer</li><li>A clear spot on the street or driveway for the crane, about 40 feet long</li><li>Overhead lines and trees marked, since the shell swings wide</li><li>The pool delivered on its trailer at the time the crane arrives, so you pay one minimum</li></ul>
@@ -189,5 +199,31 @@
 <div class="cta"><h2 style="margin-top:0">Tell us about your lift</h2><p>Send the weight, the reach and the date. A local operator replies with a written quote.</p><p><a href="/get-a-quote/">Get a free quote →</a></p></div>
 <p class="disclose">Norman Crane Rental is a local referral service. We pass your request to an independent, insured crane company that serves central Oklahoma; that company quotes, schedules and does the lift.</p>
 </div></main>
-<footer><div class="wrap">© 2026 Norman Crane Rental · Norman, OK · <a href="/how-it-works/">How it works</a> · <a href="/privacy/">Privacy</a> · Updated 2026-12-23</div></footer>
+<footer><div class="wrap">© 2026 Norman Crane Rental · Norman, OK · <a href="/how-it-works/">How it works</a> · <a href="/privacy/">Privacy</a> · Updated 2026-12-29</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>

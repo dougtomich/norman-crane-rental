@@ -2,13 +2,22 @@
 <html lang="es-US">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LH6CQ9B1JZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LH6CQ9B1JZ');
+</script>
+<!-- End Google tag -->
 <title>Privacidad | Renta de Grúas Norman</title>
-<meta name="description" content="Cómo manejamos los datos que nos manda.">
+<meta name="description" content="C&amp;oacute;mo Renta de Grúas Norman maneja los datos del izaje que usted manda: qu&amp;eacute; se recopila, con qui&amp;eacute;n se comparte y c&amp;oacute;mo pedir que se borre.">
 <link rel="canonical" href="https://normancranerental.com/es/privacidad/">
 <link rel="alternate" hreflang="en-US" href="https://normancranerental.com/privacy/">
 <link rel="alternate" hreflang="es-US" href="https://normancranerental.com/es/privacidad/">
 <link rel="alternate" hreflang="x-default" href="https://normancranerental.com/privacy/">
-<meta property="og:title" content="Privacidad | Renta de Grúas Norman"><meta property="og:description" content="Cómo manejamos los datos que nos manda.">
+<meta property="og:title" content="Privacidad | Renta de Grúas Norman"><meta property="og:description" content="C&amp;oacute;mo Renta de Grúas Norman maneja los datos del izaje que usted manda: qu&amp;eacute; se recopila, con qui&amp;eacute;n se comparte y c&amp;oacute;mo pedir que se borre.">
 <meta property="og:url" content="https://normancranerental.com/es/privacidad/"><meta property="og:type" content="website"><meta property="og:locale" content="es_US">
 <meta name="geo.region" content="US-OK"><meta name="geo.placename" content="Norman">
 <link rel="stylesheet" href="/styles.css">
@@ -91,7 +100,7 @@
 <body>
 <header><div class="wrap top"><a class="brand" href="/es/">Renta de Grúas Norman</a>
 <span class="actions"><a href="/es/cotizacion/">Pida su cotización gratis</a><a class="alt" href="tel:+18323900779">Llamar (832) 390-0779</a><a class="alt" href="sms:+18323900779">Mensaje</a><a class="alt" href="/privacy/" hreflang="en">English</a></span></div>
-<nav><div class="wrap"><a href="/es/grua-con-operador/">Grúa con operador</a><a href="/es/renta-camion-grua/">Camión grúa</a><a href="/es/montaje-de-trusses/">Trusses</a><a href="/es/izaje-unidades-aire-acondicionado/">Aire acondicionado</a><a href="/es/costo-renta-de-grua/">Costos</a><a href="/es/zonas-de-servicio/">Zonas</a><a href="/es/preguntas-frecuentes/">Preguntas</a><a href="/es/como-funciona/">Cómo funciona</a></div></nav></header>
+<nav><div class="wrap"><a href="/es/grua-con-operador/">Grúa con operador</a><a href="/es/renta-camion-grua/">Camión grúa</a><a href="/es/montaje-de-trusses/">Trusses</a><a href="/es/izaje-unidades-aire-acondicionado/">Aire acondicionado</a><a href="/es/que-tamano-de-grua-necesito/">&iquest;Qu&eacute; tama&ntilde;o?</a><a href="/es/costo-renta-de-grua/">Costos</a><a href="/es/zonas-de-servicio/">Zonas</a><a href="/es/preguntas-frecuentes/">Preguntas</a><a href="/es/como-funciona/">Cómo funciona</a></div></nav></header>
 <section class="hero"><div class="wrap"><h1>Privacidad</h1><p class="lead">Usamos los datos que nos manda solo para conseguirle una cotización de grúa.</p></div></section>
 <main><div class="wrap">
 <p>Cuando manda el formulario o llama, compartimos su nombre, sus datos de contacto y los datos del trabajo con la compañía de grúas que le va a cotizar. No vendemos su información a nadie más. El formulario funciona con Tally, y este sitio puede usar estadísticas básicas de visitas sin cookies. Para que borremos sus datos, mándenos un mensaje con el formulario.</p>
@@ -99,5 +108,31 @@
 
 <p class="disclose">Renta de Grúas Norman es un servicio local de referencias. Pasamos su solicitud a una compañía de grúas independiente y asegurada que da servicio en el centro de Oklahoma; esa compañía cotiza, agenda y hace el trabajo.</p>
 </div></main>
-<footer><div class="wrap">© 2026 Renta de Grúas Norman · Norman, OK · <a href="/es/como-funciona/">Cómo funciona</a> · <a href="/es/privacidad/">Privacidad</a> · Updated 2026-12-23</div></footer>
+<footer><div class="wrap">© 2026 Renta de Grúas Norman · Norman, OK · <a href="/es/como-funciona/">Cómo funciona</a> · <a href="/es/privacidad/">Privacidad</a> · Updated 2026-12-29</div></footer>
+
+<!-- Lead tracking -->
+<script>
+(function () {
+  function ev(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a) return;
+    var tel = a.getAttribute('href').indexOf('tel:') === 0;
+    ev(tel ? 'phone_call' : 'text_message', {
+      method: tel ? 'phone' : 'sms',
+      link_url: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.matches && f.matches('form[data-lead]')) {
+      ev('generate_lead', { form_id: f.getAttribute('id') || 'quote', page_path: location.pathname });
+    }
+  }, true);
+})();
+</script>
+<!-- End lead tracking -->
 </body></html>
